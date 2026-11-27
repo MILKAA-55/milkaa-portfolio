@@ -1,0 +1,76 @@
+body {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+    margin: 0;
+    padding: 2rem;
+    background-color: rgba(0, 0, 0, 0.875);
+    color: white;
+}
+
+h1 {
+    font-weight: 800;
+}
+
+.contact {
+    cursor: pointer;
+    background: orange;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 17px;
+    transition: font-size 200ms ease, font-weight 200ms ease;
+}
+
+.contact:hover {
+    font-size: 20px;
+    text-decoration: underline;
+    font-weight: 800;
+}
+
+.projects {
+    cursor: pointer;
+    background: rgb(38, 150, 167);
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 17px;
+    transition: font-size 200ms ease, font-weight 200ms ease;
+}
+
+.projects:hover {
+    font-size: 20px;
+    text-decoration: underline;
+    font-weight: 800;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 24rem;
+}
+
+footer {
+    align-self: stretch;
+    text-align: center;
+    box-sizing: border-box;
+    width: calc(100% + 4rem);
+    margin: auto -2rem -2rem;
+    padding: 2rem 10%;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.9rem;
+    background-color: rgb(34, 40, 54);
+}
