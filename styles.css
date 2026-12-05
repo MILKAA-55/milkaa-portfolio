@@ -53,6 +53,24 @@ h1 {
     font-weight: 800;
 }
 
+.me {
+    cursor: pointer;
+    background: rgb(237, 71, 220);
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    border: none;
+    font-size: 17px;
+    transition: font-size 200ms ease, font-weight 200ms ease;
+}
+
+.me:hover {
+    font-size: 20px;
+    text-decoration: underline;
+    font-weight: 800;
+}
+
+
 .button-group {
     display: flex;
     flex-wrap: wrap;
@@ -73,4 +91,17 @@ footer {
     color: rgba(255, 255, 255, 0.75);
     font-size: 0.9rem;
     background-color: rgb(34, 40, 54);
+}
+
+.Linux {
+    max-width: 250px;
+    height: auto
+
+}
+.card {
+    background-color: black;
+    border-radius: 13px;
+    padding: 20px 20px;
+    cursor: pointer;
+    display: flex;
 }
