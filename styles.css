@@ -99,7 +99,7 @@ footer {
 
 }
 .card {
-    background-color: black;
+    background-color: rgb(40, 40, 40);
     border-radius: 13px;
     padding: 20px 20px;
     cursor: pointer;
