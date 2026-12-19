@@ -95,7 +95,8 @@ footer {
 
 .Linux {
     max-width: 250px;
-    height: auto
+    height: auto;
+    border-radius: 10px;
 
 }
 .card {
