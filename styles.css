@@ -106,3 +106,16 @@ footer {
     cursor: pointer;
     display: flex;
 }
+
+.milkaa {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    position: absolute;
+    top: 22px;
+    left: 11px;
+    background-color: rgb(107, 89, 208);
+    padding: 20px 10px;
+    border-radius: 10px;
+}
